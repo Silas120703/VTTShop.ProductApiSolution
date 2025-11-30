@@ -1,0 +1,8 @@
+2025-12-01 00:13:56.820 +07:00 [INF] Conflicting method/path combination "POST api/Products" for actions - ProductApi.Presentation.Controllers.ProductsController.CreateProduct (ProductApi.Presentation), ProductApi.Presentation.Controllers.ProductsController.UpdateProduct (ProductApi.Presentation). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+2025-12-01 00:13:56.859 +07:00 [WRN] Conflicting method/path combination "POST api/Products" for actions - ProductApi.Presentation.Controllers.ProductsController.CreateProduct (ProductApi.Presentation), ProductApi.Presentation.Controllers.ProductsController.UpdateProduct (ProductApi.Presentation). Actions require a unique method/path combination for Swagger/OpenAPI 2.0 and 3.0. Use ConflictingActionsResolver as a workaround or provide your own implementation of PathGroupSelector.
+2025-12-01 00:18:24.309 +07:00 [INF] Object reference not set to an instance of an object.
+2025-12-01 00:18:24.341 +07:00 [WRN] Object reference not set to an instance of an object.
+2025-12-01 00:21:02.541 +07:00 [INF] Object reference not set to an instance of an object.
+2025-12-01 00:21:02.613 +07:00 [WRN] Object reference not set to an instance of an object.
+2025-12-01 00:25:32.350 +07:00 [INF] Object reference not set to an instance of an object.
+2025-12-01 00:25:32.377 +07:00 [WRN] Object reference not set to an instance of an object.
